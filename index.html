@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" href="favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=New+Rocker&family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <title>GM News</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="media.css">
+  <style>
+  </style>
+</head>
+<body>
+<!-- log in popup -->
+<div id="loginPopup" class="popup">
+  <div class="popup-content">
+    <span id="closeBtn" class="close">&times;</span>
+    <h2>Login</h2>
+    <form id="loginForm">
+      <input type="email" placeholder="Email" required>
+      <input type="password" placeholder="Password" required>
+      <button id="loginSubmitButton" type="submit">Login</button>
+    </form>
+  </div>
+</div>
+<!-- signup popup -->
+ <div id="signupPopup" class="popup">
+  <div class="popup-content">
+    <span id="closeBtn1" class="close">&times;</span>
+    <h2>Sign Up</h2>
+    <form id="signupForm">
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email" required>
+      <input type="password" placeholder="Password" required>
+      <input type="password" placeholder="Confirm Password" required>
+      <button id="signupsubmitbutton" type="submit">Sign Up</button>
+    </form>
+  </div>
+</div>
+<!-- provacy policy popup -->
+<div id="privacyPopup" class="popup">
+  <div class="popup-content">
+    <span id="closeBtn2" class="close">&times;</span>
+    <h2>Privacy Policy</h2>
+    <p>
+      Your privacy is important to us. We collect minimal personal information
+      necessary to provide our services. We do not share your data with third parties
+      without your consent. By using our site, you agree to our privacy practices.
+    </p>
+    <p>
+      For more details, please read our full privacy policy on our website.
+    </p>
+    <button id="agreeBtn">I Understand</button>
+  </div>
+</div>
+<!-- terms of service popup -->
+ <div id="termsPopup" class="popup">
+  <div class="popup-content">
+    <span id="closeBtn3" class="close">&times;</span>
+    <h2>Terms of Service</h2>
+    <p>
+      By using our website or services, you agree to comply with all applicable laws
+      and regulations. You are responsible for any content you post and for maintaining
+      the confidentiality of your account information.
+    </p>
+    <p>
+      We reserve the right to modify these terms at any time without prior notice.
+      Continued use of the services constitutes acceptance of the updated terms.
+    </p>
+    <button id="agreeBtn1">I Agree</button>
+  </div>
+</div>
+<!-- become a writer -->
+<div id="applicationPopup" class="popup">
+  <div class="popup-content">
+    <span id="closeBtn4" class="close">&times;</span>
+    <h2>Writer Application</h2>
+    <form id="writerForm">
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Write your application here..." rows="6" required></textarea>
+      <button type="submit">Submit Application</button>
+    </form>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">G.M.</div>
+
+    <nav class="nav-links">
+      <a href="#">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a class="username" id="username"></a>
+      <div class="login user">
+          <button id="loginBtn">Login</button>
+      </div>
+      <div class="logout user">
+          <button id="logoutBtn">Logout</button>
+      </div>
+      <div class="signup user">
+          <button id="signupBtn">Sign Up</button>
+          </div>
+    </nav>
+ 
+    <div class="search-box search">
+      <input type="text" placeholder="Search..." id="searchInput">
+      <button>Clear</button>
+    </div>
+   
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="content" id="newsContainer">
+    <!-- NEWS ITEM 1 -->
+    <div class="dots">
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+</div>
+
+  </main>
+<footer>
+    <div class="links">
+        <button id="privacyBtn">Privacy Policy
+        </button>
+        <button id="termsBtn">Terms of Service</button>
+    <button id="applyBtn">Apply to Become a Writer</button>
+    </div>
+</footer>
+<script type="module">
+  // Import the functions you need from the SDKs you need
+  import {displayNews, debug} from "./index.js";
+  displayNews().then(() => {
+        debug();
+    })
+    .catch((error) => {
+        console.error("Something went wrong:", error);
+    });;
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/12.8.0/firebase-app.js";
+  import { getFirestore,collection, getDocs,doc} from "https://www.gstatic.com/firebasejs/12.8.0/firebase-firestore.js";
+
+  // TODO: Add SDKs for Firebase products that you want to use
+  // https://firebase.google.com/docs/web/setup#available-libraries
+
+  // Your web app's Firebase configuration
+  const firebaseConfig = {
+    apiKey: "AIzaSyCypNYtpWhZGyWmx8pbJ0ve4Ed9Ti9dnqQ",
+    authDomain: "news1-3a369.firebaseapp.com",
+    projectId: "news1-3a369",
+    storageBucket: "news1-3a369.firebasestorage.app",
+    messagingSenderId: "642974669714",
+    appId: "1:642974669714:web:0be080f241493226d0bf4b"
+  };
+
+  // Initialize Firebase
+  const app = initializeApp(firebaseConfig);
+  const db = getFirestore(app);
+
+
+
+</script>
+<script src="index.js" type="module"></script>
+<script src="search.js" type="module"></script>
+</body>
+</html>

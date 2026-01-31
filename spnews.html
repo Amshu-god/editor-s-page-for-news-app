@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="spnews.css">
+  <link rel="stylesheet" href="media.css">
+  <link rel="icon" href="favicon.ico">
+</head>
+<body>
+    <!-- log in popup -->
+<div id="loginPopup" class="popup">
+  <div class="popup-content">
+    <span id="closeBtn" class="close">&times;</span>
+    <h2>Login</h2>
+    <form>
+      <input type="text" placeholder="Username" required>
+      <input type="password" placeholder="Password" required>
+      <button type="submit">Login</button>
+    </form>
+  </div>
+</div>
+<!-- signup popup -->
+ <div id="signupPopup" class="popup">
+  <div class="popup-content">
+    <span id="closeBtn1" class="close">&times;</span>
+    <h2>Sign Up</h2>
+    <form>
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email" required>
+      <input type="password" placeholder="Password" required>
+      <input type="password" placeholder="Confirm Password" required>
+      <button type="submit">Sign Up</button>
+    </form>
+  </div>
+</div>
+<!-- provacy policy popup -->
+<div id="privacyPopup" class="popup">
+  <div class="popup-content">
+    <span id="closeBtn2" class="close">&times;</span>
+    <h2>Privacy Policy</h2>
+    <p>
+      Your privacy is important to us. We collect minimal personal information
+      necessary to provide our services. We do not share your data with third parties
+      without your consent. By using our site, you agree to our privacy practices.
+    </p>
+    <p>
+      For more details, please read our full privacy policy on our website.
+    </p>
+    <button id="agreeBtn">I Understand</button>
+  </div>
+</div>
+<!-- terms of service popup -->
+ <div id="termsPopup" class="popup">
+  <div class="popup-content">
+    <span id="closeBtn3" class="close">&times;</span>
+    <h2>Terms of Service</h2>
+    <p>
+      By using our website or services, you agree to comply with all applicable laws
+      and regulations. You are responsible for any content you post and for maintaining
+      the confidentiality of your account information.
+    </p>
+    <p>
+      We reserve the right to modify these terms at any time without prior notice.
+      Continued use of the services constitutes acceptance of the updated terms.
+    </p>
+    <button id="agreeBtn1">I Agree</button>
+  </div>
+</div>
+<!-- become a writer -->
+<div id="applicationPopup" class="popup">
+  <div class="popup-content">
+    <span id="closeBtn4" class="close">&times;</span>
+    <h2>Writer Application</h2>
+    <form id="writerForm">
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Write your application here..." rows="6" required></textarea>
+      <button type="submit">Submit Application</button>
+    </form>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">G.M.</div>
+
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <div class="login">
+          <button id="loginBtn">Login</button>
+      </div>
+            <div class="logout user">
+          <button id="logoutBtn">Logout</button>
+      </div>
+      <div class="signup">
+          <button id="signupBtn">Sign Up</button>
+          </div>
+    </nav>
+ 
+    <div class="search-box search" style="display: none;">
+      <input type="text" placeholder="Search..." id="searchInput">
+      <button>Clear</button>
+    </div>
+</header>
+<!-- main content -->
+<div id="newscontainer">
+       <div class="dots">
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+</div>
+</div>
+<footer>
+    <div class="links">
+        <button id="privacyBtn">Privacy Policy
+        </button>
+        <button id="termsBtn">Terms of Service</button>
+    <button id="applyBtn">Apply to Become a Writer</button>
+</div>
+</footer>
+<script type="module">
+
+</script>
+<script src="index.js" type="module"></script>
+<script src="loader.js" type="module"></script>
+</body>
+</html>

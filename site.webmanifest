@@ -1,0 +1,16 @@
+{
+    "name": "G.M. News",
+    "short_name": "GM News",
+    "start_url": ".",
+    "display": "standalone",
+    "description": "A simple project to test Firebase integration.",
+    "theme_color": "#ffa600",
+    "background_color": "#ffa600",
+    "icons": [
+        {
+        "src": "favicon.ico",
+        "sizes": "128x128",
+        "type": "image/x-icon"
+        }
+    ]
+}
